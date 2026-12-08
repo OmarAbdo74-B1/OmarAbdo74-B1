@@ -65,9 +65,13 @@ Role-based AWS infrastructure automation with VPC, ALB, RDS and Ansible Vault.
 
 <a href="https://github.com/OmarAbdo74-B1/ansible-aws-3tier-ha"><img src="https://github.com/OmarAbdo74-B1/ansible-aws-3tier-ha/raw/main/architecture-diagram.png" alt="Ansible AWS 3-Tier HA project screenshot" width="650"/></a>
 
-## Leadership & achievements
-- Telemetry Team Leader — T-Racers Formula Student, Tanta University.
-- Formula Student UK 2026 team results: 3rd overall and 1st in Project Management.
+## Leadership & Achievements
+
+<img src="assets/t-racers-icon.svg" alt="T-Racers" width="64"/> &nbsp; <img src="assets/formula-student-icon.svg" alt="Formula Student UK" width="64"/>
+
+- **Telemetry Team Leader** — T-Racers, Tanta University.
+- **Formula Student UK 2025** — 27th Overall.
+- **Formula Student UK 2026** — 3rd Overall, 1st in Project Management.
 
 ---
 <div align="center">Building secure, reliable and automated infrastructure.</div>
