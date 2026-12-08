@@ -1,10 +1,12 @@
 <div align="center">
 
-# Hi, I'm Omar Abdo 👋
+
+<img src="assets/omar-abdo-dots.svg" alt="Omar Abdo" width="600"/>
+
 ### DevOps & Cloud Engineer
 Cloud Infrastructure · Kubernetes · GitOps · DevSecOps
 
-<img src="assets/kubernetes-dots.svg" alt="Animated Kubernetes dot matrix" width="630"/>
+
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-abdo-devops/)
 
@@ -14,8 +16,10 @@ Cloud Infrastructure · Kubernetes · GitOps · DevSecOps
 AWS Certified Solutions Architect – Associate and Communications Engineering student at Tanta University (expected graduation 2027). I build and troubleshoot secure, automated infrastructure through hands-on personal and team projects, with a focus on Kubernetes, cloud migration, CI/CD and platform engineering.
 
 ## Certifications
-![AWS SAA](https://img.shields.io/badge/AWS-Solutions%20Architect%20Associate-FF9900?style=for-the-badge)
-![AWS CCP](https://img.shields.io/badge/AWS-Cloud%20Practitioner-FF9900?style=for-the-badge)
+<div align="center">
+<a href="https://aws.amazon.com/certification/certified-solutions-architect-associate/"><img src="https://d1.awsstatic.com/onedam/marketing-channels/website/aws/en_US/certification/approved/images/certification-badges/saa-badge-resized.2a04c719469087b101fa1445157492929a8b9e76.png" width="145" alt="AWS Certified Solutions Architect Associate"/></a>
+<a href="https://aws.amazon.com/certification/certified-cloud-practitioner/"><img src="https://d1.awsstatic.com/onedam/marketing-channels/website/aws/en_US/certification/approved/images/certification-badges/clf-badge-resized.af6428258905cc1838aa186fb6c543c3a026694c.png" width="145" alt="AWS Certified Cloud Practitioner"/></a>
+</div>
 
 ## Technical stack
 
