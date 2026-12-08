@@ -48,6 +48,13 @@ On-premises Kubernetes to AWS EKS migration, Terraform modules, Jenkins CI/CD, A
 
 <a href="https://github.com/OmarAbdo74-B1/ironclad-eks-platform"><img src="https://github.com/OmarAbdo74-B1/ironclad-eks-platform/raw/main/docs/onprem/screenshots/00-architecture/target-architecture.png" alt="Ironclad EKS Platform project screenshot" width="650"/></a>
 
+### [Kubernetes Engineering Labs](https://github.com/OmarAbdo74-B1/Kubernetes-Course-Tasks)
+Hands-on Kubernetes labs covering StatefulSets, MySQL replication, RBAC, NetworkPolicies and Helm.
+
+<a href="https://github.com/OmarAbdo74-B1/Kubernetes-Course-Tasks"><img src="https://raw.githubusercontent.com/MLOpsMENACommunity/Kubernetes-Course-Tasks/master/task-session-3/images/architecture.png" alt="Task 3 original course reference architecture" width="650"/></a>
+
+*Reference architecture: [MLOps MENA Community — Task 3](https://github.com/MLOpsMENACommunity/Kubernetes-Course-Tasks/tree/master/task-session-3). My implementation and its differences are documented in the project repository.*
+
 ### [DockerSwarm DeployOps](https://github.com/OmarAbdo74-B1/DockerSwarm-DeployOps)
 Docker Swarm orchestration, Jenkins deployments, Traefik TLS and PostgreSQL replication.
 
@@ -57,11 +64,6 @@ Docker Swarm orchestration, Jenkins deployments, Traefik TLS and PostgreSQL repl
 Role-based AWS infrastructure automation with VPC, ALB, RDS and Ansible Vault.
 
 <a href="https://github.com/OmarAbdo74-B1/ansible-aws-3tier-ha"><img src="https://github.com/OmarAbdo74-B1/ansible-aws-3tier-ha/raw/main/architecture-diagram.png" alt="Ansible AWS 3-Tier HA project screenshot" width="650"/></a>
-
-### [Kubernetes Engineering Labs](https://github.com/OmarAbdo74-B1/Kubernetes-Course-Tasks)
-Hands-on Kubernetes labs covering StatefulSets, MySQL replication, RBAC, NetworkPolicies and Helm.
-
-<a href="https://github.com/OmarAbdo74-B1/Kubernetes-Course-Tasks"><img src="https://github.com/OmarAbdo74-B1/Kubernetes-Course-Tasks/raw/main/Task-3/screenshots/02-helm-and-resources.png" alt="Kubernetes Engineering Labs project screenshot" width="650"/></a>
 
 ## Leadership & achievements
 - Telemetry Team Leader — T-Racers Formula Student, Tanta University.
