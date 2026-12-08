@@ -1,16 +1,67 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**OmarAbdo74-B1/OmarAbdo74-B1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Omar Abdo 👋
+### DevOps & Cloud Engineer
+Cloud Infrastructure · Kubernetes · GitOps · DevSecOps
 
-Here are some ideas to get you started:
+<img src="assets/kubernetes-dots.svg" alt="Animated Kubernetes dot matrix" width="630"/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-abdo-devops/)
+
+</div>
+
+## About me
+AWS Certified Solutions Architect – Associate and Communications Engineering student at Tanta University (expected graduation 2027). I build and troubleshoot secure, automated infrastructure through hands-on personal and team projects, with a focus on Kubernetes, cloud migration, CI/CD and platform engineering.
+
+## Certifications
+![AWS SAA](https://img.shields.io/badge/AWS-Solutions%20Architect%20Associate-FF9900?style=for-the-badge)
+![AWS CCP](https://img.shields.io/badge/AWS-Cloud%20Practitioner-FF9900?style=for-the-badge)
+
+## Technical stack
+
+**Cloud & IaC**
+
+![Cloud & IaC](https://skillicons.dev/icons?i=aws,terraform,ansible)
+
+**Containers & orchestration**
+
+![Containers & orchestration](https://skillicons.dev/icons?i=docker,kubernetes,helm)
+
+**CI/CD & GitOps**
+
+![CI/CD & GitOps](https://skillicons.dev/icons?i=jenkins,git,github)
+
+**Observability & systems**
+
+![Observability & systems](https://skillicons.dev/icons?i=prometheus,grafana,linux,bash,python)
+
+**Additional tools:** Argo CD · Kustomize · Trivy · SonarQube · Velero · Traefik · PostgreSQL · Redis
+
+## Featured projects
+
+### [Ironclad EKS Platform](https://github.com/OmarAbdo74-B1/ironclad-eks-platform)
+On-premises Kubernetes to AWS EKS migration, Terraform modules, Jenkins CI/CD, Argo CD GitOps, security guardrails and observability.
+
+<a href="https://github.com/OmarAbdo74-B1/ironclad-eks-platform"><img src="https://github.com/OmarAbdo74-B1/ironclad-eks-platform/raw/main/docs/onprem/screenshots/00-architecture/target-architecture.png" alt="Ironclad EKS Platform project screenshot" width="650"/></a>
+
+### [DockerSwarm DeployOps](https://github.com/OmarAbdo74-B1/DockerSwarm-DeployOps)
+Docker Swarm orchestration, Jenkins deployments, Traefik TLS and PostgreSQL replication.
+
+<a href="https://github.com/OmarAbdo74-B1/DockerSwarm-DeployOps"><img src="https://github.com/OmarAbdo74-B1/DockerSwarm-DeployOps/raw/main/docs/architecture-diagram.jpg" alt="DockerSwarm DeployOps project screenshot" width="650"/></a>
+
+### [Ansible AWS 3-Tier HA](https://github.com/OmarAbdo74-B1/ansible-aws-3tier-ha)
+Role-based AWS infrastructure automation with VPC, ALB, RDS and Ansible Vault.
+
+<a href="https://github.com/OmarAbdo74-B1/ansible-aws-3tier-ha"><img src="https://github.com/OmarAbdo74-B1/ansible-aws-3tier-ha/raw/main/architecture-diagram.png" alt="Ansible AWS 3-Tier HA project screenshot" width="650"/></a>
+
+### [Kubernetes Engineering Labs](https://github.com/OmarAbdo74-B1/Kubernetes-Course-Tasks)
+Hands-on Kubernetes labs covering StatefulSets, MySQL replication, RBAC, NetworkPolicies and Helm.
+
+<a href="https://github.com/OmarAbdo74-B1/Kubernetes-Course-Tasks"><img src="https://github.com/OmarAbdo74-B1/Kubernetes-Course-Tasks/raw/main/Task-3/screenshots/02-helm-and-resources.png" alt="Kubernetes Engineering Labs project screenshot" width="650"/></a>
+
+## Leadership & achievements
+- Telemetry Team Leader — T-Racers Formula Student, Tanta University.
+- Formula Student UK 2026 team results: 3rd overall and 1st in Project Management.
+
+---
+<div align="center">Building secure, reliable and automated infrastructure.</div>
