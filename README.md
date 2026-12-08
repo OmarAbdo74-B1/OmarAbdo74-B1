@@ -48,7 +48,7 @@ On-premises Kubernetes to AWS EKS migration, Terraform modules, Jenkins CI/CD, A
 
 <a href="https://github.com/OmarAbdo74-B1/ironclad-eks-platform"><img src="https://github.com/OmarAbdo74-B1/ironclad-eks-platform/raw/main/docs/onprem/screenshots/00-architecture/target-architecture.png" alt="Ironclad EKS Platform project screenshot" width="650"/></a>
 
-### [Kubernetes Engineering Labs](https://github.com/OmarAbdo74-B1/Kubernetes-Course-Tasks)
+### [Kubernetes Infrastructure & Security Labs](https://github.com/OmarAbdo74-B1/Kubernetes-Course-Tasks)
 Hands-on Kubernetes labs covering StatefulSets, MySQL replication, RBAC, NetworkPolicies and Helm.
 
 <a href="https://github.com/OmarAbdo74-B1/Kubernetes-Course-Tasks"><img src="https://raw.githubusercontent.com/MLOpsMENACommunity/Kubernetes-Course-Tasks/master/task-session-3/images/architecture.png" alt="Task 3 original course reference architecture" width="650"/></a>
